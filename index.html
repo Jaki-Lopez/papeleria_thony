@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papelería Thony</title>
+  <meta name="description" content="Papelería Thony: útiles escolares, artículos de oficina, impresiones y copias. Envíos locales y atención por WhatsApp." />
+  <link rel="icon" href="assets/LOGO.jpg" type="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#inicio">
+        <img src="assets/LOGO.jpg" alt="Logo Papelería Thony" width="36" height="36"/>
+        <span>Papelería Thony</span>
+      </a>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="cta cta--whatsapp" href="https://wa.me/529532769616" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1>Todo para la escuela y la oficina</h1>
+        <p>SERVICIO DE: COPIAS, IMPRESIONES, RECARGAS, PAGO DE SERVICIO, VENTA DE CUENTA STREAMING Y MUCHO MÁS.</p>
+        <div class="hero__actions">
+          <a href="#productos" class="cta">Ver productos</a>
+          <a href="#contacto" class="cta cta--outline">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="section">
+      <div class="container">
+        <h2 class="section__title">Productos destacados</h2>
+        <div class="grid products">
+          <article class="card">
+            <div class="card__tag">Nuevo</div>
+            <h3>Cuadernos profesionales</h3>
+            <p>Rayado, cuadriculado, doble raya. Marca Scribe</p>
+            <div class="price">$30 MXN</div>
+          </article>
+          <article class="card">
+            <h3>Plumas y marcadores</h3>
+            <p>Punta fina, resaltadores pastel y neón, marcadores de aceite y agua</p>
+            <div class="price">Desde $12 MXN</div>
+          </article>
+          <article class="card">
+            <h3>Carpetas y folders</h3>
+            <p>Oficio y carta, varios colores.</p>
+            <div class="price">Desde $5 MXN</div>
+          </article>
+          <article class="card">
+            <div class="card__tag">Promo</div>
+            <h3>Combo Streaming</h3>
+            <p>Crea tu propio combo Disney, Netflix, Canva, Spotify, Paramount y mucho más.</p>
+            <div class="price">Precio desde $80 MXN</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section alt">
+      <div class="container">
+        <h2 class="section__title">Servicios</h2>
+        <div class="grid services">
+          <article class="card">
+            <h3>Impresiones y copias</h3>
+            <p>Blanco/Negro y color. Tamaño Carta</p>
+            <p class="small">Desde $2.00 por copia B/N.</p>
+          </article>
+          <article class="card">
+            <h3>Escaneo y envío</h3>
+            <p>Digitaliza tus documentos y te los enviamos por correo o WhatsApp.</p>
+          </article>
+          <article class="card">
+            <h3>Encuadernado y plastificado</h3>
+            <p>Engargolado, laminado tamaño credencial y carta.</p>
+          </article>
+          <article class="card">
+            <h3>Cuenta de Streaming</h3>
+            <p>Venta de Canva, Netflix, Disney, Paramount y mucho más</p>
+            <p class="small">Desde $100</p>
+          </article>
+          <article class="card">
+            <h3>Recarga y pago de servicios</h3>
+            <p> Recarga y pago de servicios de todas las companias</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="promociones" class="section">
+      <div class="container">
+        <h2 class="section__title">Promociones</h2>
+        <div class="promo">
+          <strong>Descuento</strong> COMPRA DE ESTRAMING <span class="chip">APARTIR DE LA TERCERA COMPRA</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section alt">
+      <div class="container contact">
+        <div class="contact__info">
+          <h2 class="section__title">Contacto</h2>
+          <ul class="list">
+            <li><strong>Dirección:</strong> CALLE REVOLUCIÓN 1910 S/N, SAN JUAN TEPONAXTLA</li>
+            <li><strong>Horario:</strong> LUNES A DOMINGO 6:20AM - 8:40 PM</li>
+            <li><strong>Teléfono/WhatsApp:</strong> <a href="https://wa.me/529532769616" target="_blank" rel="noopener">953 276 9616</a></li>
+            </ul>
+          <form class="contact__form" onsubmit="return handleContact(event)">
+            <h3>Escríbenos</h3>
+            <label>Nombre
+              <input type="text" name="nombre" required />
+            </label>
+            <label>Correo
+              <input type="email" name="correo" required />
+            </label>
+            <label>Mensaje
+              <textarea name="mensaje" rows="4" required></textarea>
+            </label>
+            <button class="cta" type="submit">Enviar</button>
+            <p class="small" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="contact__map">
+          <iframe title="Mapa de ubicación" src="https://maps.app.goo.gl/rd12ZSihwtCr5x3a7" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Papelería Thony · Todos los derechos reservados</p>
+      <nav class="nav nav--footer">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
